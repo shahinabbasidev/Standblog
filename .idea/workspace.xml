@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="08c9e070-84ee-4d7d-abab-2a6b97fdfebd" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2zitRRgPGmrGsuD9l6coydLekgO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Django Server.Standblog.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Rasaneh/Desktop/Standblog/home/templates/home&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Rasaneh\Desktop\Standblog\home\templates\home" />
+      <recent name="C:\Users\Rasaneh\Desktop\Standblog\blog\templates\blog" />
+      <recent name="C:\Users\Rasaneh\Desktop\Standblog\account\templates\account" />
+      <recent name="C:\Users\Rasaneh\Desktop\Standblog\static\vendor" />
+      <recent name="C:\Users\Rasaneh\Desktop\Standblog\static\js" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Standblog" type="Python.DjangoServer" factoryName="Django server">
+      <module name="Standblog" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="Standblog.settings" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PY-252.23892.439" />
+        <option value="bundled-python-sdk-b3ae9b5d7125-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.439" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="08c9e070-84ee-4d7d-abab-2a6b97fdfebd" name="Changes" comment="" />
+      <created>1752225713177</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752225713177</updated>
+      <workItem from="1752225714311" duration="2188000" />
+      <workItem from="1752243441447" duration="3269000" />
+      <workItem from="1752263608447" duration="3356000" />
+      <workItem from="1752336863517" duration="1565000" />
+      <workItem from="1752416495080" duration="887000" />
+      <workItem from="1752420065544" duration="102000" />
+      <workItem from="1752508862572" duration="5376000" />
+      <workItem from="1752600442142" duration="8632000" />
+      <workItem from="1752675339907" duration="7831000" />
+      <workItem from="1752765876401" duration="2672000" />
+      <workItem from="1752829573394" duration="1638000" />
+      <workItem from="1752937183984" duration="3130000" />
+      <workItem from="1753108730792" duration="7314000" />
+      <workItem from="1753195745602" duration="1833000" />
+      <workItem from="1753440914523" duration="2261000" />
+      <workItem from="1753630094479" duration="39000" />
+      <workItem from="1753634181168" duration="4437000" />
+      <workItem from="1753644437298" duration="3972000" />
+      <workItem from="1753711773747" duration="106000" />
+      <workItem from="1753711899958" duration="5555000" />
+      <workItem from="1753800919988" duration="3127000" />
+      <workItem from="1753805990750" duration="3030000" />
+      <workItem from="1753818580510" duration="611000" />
+      <workItem from="1753822497874" duration="57000" />
+      <workItem from="1753884429737" duration="7347000" />
+      <workItem from="1753895849668" duration="1541000" />
+      <workItem from="1753904898270" duration="14000" />
+      <workItem from="1754146111086" duration="7509000" />
+      <workItem from="1754163254655" duration="4592000" />
+      <workItem from="1754169180206" duration="8000" />
+      <workItem from="1754238294516" duration="10728000" />
+      <workItem from="1754315985012" duration="6261000" />
+      <workItem from="1754332299363" duration="46000" />
+      <workItem from="1754405974051" duration="8338000" />
+      <workItem from="1754484341872" duration="3764000" />
+      <workItem from="1754489646336" duration="4357000" />
+      <workItem from="1754641873349" duration="5385000" />
+      <workItem from="1754661648013" duration="3898000" />
+      <workItem from="1754751037299" duration="1310000" />
+      <workItem from="1754754612742" duration="1923000" />
+      <workItem from="1754756843328" duration="5860000" />
+      <workItem from="1754771329297" duration="689000" />
+      <workItem from="1754836060475" duration="5442000" />
+      <workItem from="1754925972293" duration="4516000" />
+      <workItem from="1755008652299" duration="1574000" />
+      <workItem from="1755449891388" duration="849000" />
+      <workItem from="1755457271123" duration="274000" />
+      <workItem from="1755457567259" duration="64000" />
+      <workItem from="1755457650457" duration="58000" />
+      <workItem from="1755457806029" duration="56000" />
+      <workItem from="1755529208084" duration="110000" />
+      <workItem from="1755615069435" duration="5406000" />
+      <workItem from="1755623012448" duration="2142000" />
+      <workItem from="1755696224461" duration="5102000" />
+      <workItem from="1755717337157" duration="797000" />
+      <workItem from="1755785270405" duration="1477000" />
+      <workItem from="1755796320206" duration="2044000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

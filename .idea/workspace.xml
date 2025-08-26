@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="08c9e070-84ee-4d7d-abab-2a6b97fdfebd" name="Changes" comment="" />
+    <list default="true" id="08c9e070-84ee-4d7d-abab-2a6b97fdfebd" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -40,8 +42,9 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
     &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR_AND_PREVIEW&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/Rasaneh/Desktop/Standblog/home/templates/home&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -159,7 +162,13 @@
       <workItem from="1755696224461" duration="5102000" />
       <workItem from="1755717337157" duration="797000" />
       <workItem from="1755785270405" duration="1477000" />
-      <workItem from="1755796320206" duration="2044000" />
+      <workItem from="1755796320206" duration="2879000" />
+      <workItem from="1755843304135" duration="2504000" />
+      <workItem from="1755857092823" duration="15000" />
+      <workItem from="1755857232177" duration="11000" />
+      <workItem from="1756068205276" duration="121000" />
+      <workItem from="1756225011472" duration="1264000" />
+      <workItem from="1756231689999" duration="1377000" />
     </task>
     <servers />
   </component>
